@@ -28,6 +28,6 @@ Learning Python, Linux commands, and Git workflows.
 
 Connect With Me
 
-LinkedIn: [Add Your LinkedIn URL]
-Email: [Add Your College Email]
+LinkedIn: www.linkedin.com/in/preet-badyal-725423432
+Email: 2601010207@krmu.edu.in
 GitHub: https://github.com/preetbadyal8
