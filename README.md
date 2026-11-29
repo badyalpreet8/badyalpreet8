@@ -26,5 +26,5 @@ Git workflows, API interaction, and Markdown documentation.
 
 ## Connect With Me
 
-- LinkedIn: Add your LinkedIn profile URL
-- Email: Add your college email address
+- LinkedIn: www.linkedin.com/in/preet-badyal-725423432
+- Email: 2601010207@krmu.edu.in
