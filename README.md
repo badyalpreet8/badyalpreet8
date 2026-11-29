@@ -1,4 +1,3 @@
-
 Hi, I am Preet Badyal!
 
 About Me
